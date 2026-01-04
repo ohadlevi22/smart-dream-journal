@@ -1,0 +1,10 @@
+installation:
+  version: 6.0.0-alpha.22
+  installDate: 2026-01-04T18:05:42.331Z
+  lastUpdated: 2026-01-04T18:05:42.331Z
+modules:
+  - core
+  - bmm
+ides:
+  - claude-code
+  - cursor
